@@ -17,6 +17,11 @@ Status: decisions recorded. **Nothing is applied to MPH_DEV yet.**
 | Status | `aid_status` | Choice: New, In Review, Approved, Rejected | Default New |
 | Vendor | `aid_vendor` | Lookup to Contact | Required |
 | Date | `createdon` | Built-in Created On | System |
+| Reference | `aid_reference` | Autonumber text, format `VR-{SEQNUM:4}` | System-generated |
+
+**Table decisions (approved 2026-12-31)**
+- Ownership: **User or team** (Dataverse default).
+- Vendor lookup (`aid_vendor` → Contact) delete behaviour: **Remove Link**. Deleting a contact keeps its requests and clears their Vendor value. Contact's own behaviour is otherwise unchanged.
 
 ## 3. Sign-in
 

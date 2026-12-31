@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <RootNamespace>AIDemo.Plugins</RootNamespace>
+    <AssemblyName>AIDemo.Plugins</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <!-- Dataverse only registers strong-named plug-in assemblies -->
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>AIDemo.Plugins.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CrmSdk.CoreAssemblies" Version="9.0.2.56" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
