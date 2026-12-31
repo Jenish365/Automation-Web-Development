@@ -161,7 +161,7 @@
 /* Status help */
 .status-help { padding-block-start: var(--space-8); border-block-start: 1px solid var(--color-border); }
 .status-help h2 { font-size: var(--text-h3); margin-block-end: var(--space-4); }
-.status-help dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: var(--space-4) var(--space-8); margin: 0; }
+.status-help dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: var(--space-4) var(--space-6); margin: 0; }
 .status-help dt { font-weight: 600; }
 .status-help dd { margin: 0; font-size: var(--text-sm); }
 

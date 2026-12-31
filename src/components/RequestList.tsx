@@ -73,7 +73,7 @@ export default function RequestList({ state, filter, highlightId, onRetry, onCle
       {shown.map((r) => (
         <li key={r.id} className={`request-card${r.id === highlightId ? ' request-card--new' : ''}`}>
           <div className="request-card__top">
-            <span className="request-card__ref" dir="ltr">{r.reference}</span>
+            <bdi className="request-card__ref">{r.reference}</bdi>
             <StatusBadge status={r.status} />
           </div>
           <h3 className="request-card__title"><bdi>{r.title}</bdi></h3>
