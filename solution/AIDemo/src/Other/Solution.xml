@@ -84,6 +84,8 @@
     <RootComponents>
       <RootComponent type="1" schemaName="aid_vendorrequest" behavior="0" />
       <RootComponent type="1" schemaName="contact" behavior="1" />
+      <RootComponent type="91" id="{3ac00253-f004-f211-b017-7c1e523d9a35}" schemaName="AIDemo.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=9841dacd9ba3eb0f" behavior="0" />
+      <RootComponent type="92" id="{76653f56-f004-f211-b017-e4fb1efc7e3d}" behavior="0" />
     </RootComponents>
     <MissingDependencies />
   </SolutionManifest>
