@@ -42,3 +42,7 @@ coverage
 # OS
 .DS_Store
 Thumbs.db
+
+# .NET plug-in build output
+plugins/**/bin/
+plugins/**/obj/

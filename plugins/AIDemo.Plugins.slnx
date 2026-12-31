@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AIDemo.Plugins.Tests/AIDemo.Plugins.Tests.csproj" />
+  <Project Path="AIDemo.Plugins/AIDemo.Plugins.csproj" />
+</Solution>
