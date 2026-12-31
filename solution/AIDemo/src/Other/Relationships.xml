@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="aid_contact_aid_vendorrequest_vendor" />
+  <EntityRelationship Name="business_unit_aid_vendorrequest" />
+  <EntityRelationship Name="lk_aid_vendorrequest_createdby" />
+  <EntityRelationship Name="lk_aid_vendorrequest_modifiedby" />
+  <EntityRelationship Name="owner_aid_vendorrequest" />
+  <EntityRelationship Name="team_aid_vendorrequest" />
+  <EntityRelationship Name="user_aid_vendorrequest" />
+</EntityRelationships>
