@@ -1,15 +1,22 @@
-import { Routes, Route } from 'react-router-dom'
-import Layout from './components/Layout'
-import Home from './pages/Home'
-import About from './pages/About'
+import { Navigate, Route, Routes } from 'react-router-dom'
+import SiteHeader from './components/SiteHeader.tsx'
+import { getCurrentUser } from './data/currentUser.ts'
+import VendorRequests from './pages/VendorRequests.tsx'
+
+const user = getCurrentUser()
 
 export default function App() {
   return (
-    <Layout>
+    <>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <SiteHeader user={user} />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/" element={<VendorRequests user={user} />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-    </Layout>
+      <footer className="site-footer">
+        <div className="container">© {new Date().getFullYear()} AIDemo Vendor Portal · Need help? Contact your buyer.</div>
+      </footer>
+    </>
   )
 }
