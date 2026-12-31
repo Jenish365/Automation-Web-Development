@@ -1,4 +1,4 @@
-import { SIGN_IN_URL, SIGN_OUT_URL } from '../data/currentUser.ts'
+import { SIGN_IN_URL, SIGN_OUT_URL, onSignInClick } from '../data/currentUser.ts'
 import type { PortalUser } from '../data/types.ts'
 
 export default function SiteHeader({ user }: { user: PortalUser | null }) {
@@ -19,7 +19,7 @@ export default function SiteHeader({ user }: { user: PortalUser | null }) {
               <a className="btn btn-quiet btn--small" href={SIGN_OUT_URL}>Sign out</a>
             </>
           ) : (
-            <a className="btn btn-primary btn--small" href={SIGN_IN_URL}>Sign in</a>
+            <a className="btn btn-primary btn--small" href={SIGN_IN_URL} onClick={onSignInClick}>Sign in</a>
           )}
         </nav>
       </div>

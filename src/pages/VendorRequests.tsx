@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import RequestForm from '../components/RequestForm.tsx'
 import RequestList, { type ListState } from '../components/RequestList.tsx'
 import StatusSummary from '../components/StatusSummary.tsx'
-import { SIGN_IN_URL } from '../data/currentUser.ts'
+import { SIGN_IN_URL, onSignInClick } from '../data/currentUser.ts'
 import { createRequest, listMyRequests } from '../data/requestService.ts'
 import { STATUSES, type NewVendorRequest, type PortalUser, type RequestStatus } from '../data/types.ts'
 
@@ -63,7 +63,7 @@ export default function VendorRequests({ user }: { user: PortalUser | null }) {
         <section className="state-panel state-panel--hero rise">
           <h1 className="page-title">Vendor Requests</h1>
           <p className="muted">Sign in with your vendor account to submit requests and track their status. You'll only see requests raised from your account.</p>
-          <a className="btn btn-primary" href={SIGN_IN_URL}>Sign in to continue</a>
+          <a className="btn btn-primary" href={SIGN_IN_URL} onClick={onSignInClick}>Sign in to continue</a>
         </section>
       </main>
     )
